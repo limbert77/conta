@@ -1,0 +1,70 @@
+Requerimientos de negocio
+
+1. Análisis de compras
+Mostrar
+Total de compras
+Compras por proveedor
+Compras por empresa
+Compras por mes
+Compras por tipo de documento
+
+2. Análisis de ventas
+Mostrar
+Total vendido
+Ventas mensuales
+Ventas por cliente
+Ventas por empresa
+Ventas por actividad económica
+
+3. Análisis financiero
+Mostrar
+Total ingresos
+Total egresos
+Balance mensual
+Balance anual
+
+4. Análisis de pagos
+Mostrar
+Pagos realizados
+Pagos pendientes
+Pagos por banco
+Pagos por empresa
+
+5. Análisis de activos
+Mostrar
+Activos por empresa
+Activos por área
+Activos por responsable
+Depreciación
+
+6. Análisis de bancarización
+Mostrar
+Movimientos bancarios
+Bancos utilizados
+Transferencias
+Operaciones bancarias
+
+7. Análisis de kardex
+Mostrar
+Entradas
+Salidas
+Existencias
+Rotación de inventario
+
+8. Análisis de auditoría
+Mostrar
+Usuarios
+Operaciones realizadas
+Fecha
+Tipo de operación
+
+9. Indicadores gerenciales
+Mostrar
+Empresa con mayor ingreso.
+Empresa con mayor gasto.
+Empresa con mayor utilidad.
+Mes con mayores ventas.
+Mes con mayores compras.
+Activo fijo con mayor valor.
+Banco más utilizado.
+Tipo de documento más utilizado.
